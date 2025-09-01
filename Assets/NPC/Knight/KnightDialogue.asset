@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 22443b8c66a9024499d8522911839954, type: 3}
+  m_Name: KnightDialogue
+  m_EditorClassIdentifier: 
+  npcName: Gladiator
+  npcPortrait: {fileID: -7527145504033472756, guid: cd02f740cb61c2347a8fe8d064a5b2a2, type: 3}
+  dialogueLines:
+  - Hello there, traveller.
+  - I'd like a SODA, but I lack a means of employment.
+  - And you seem like a kind-hearted individual...
+  - Therefore I am requesting your financial aid.
+  autoProgressLines: 01010100
+  autoProgressDelay: 3
+  typingSpeed: 0.05
+  voiceSound: {fileID: 8300000, guid: debc7d3370728ea44ab7ccae5e64e823, type: 3}
+  voicePitch: 1
+  choices:
+  - choiceText: I'll buy you one.
+    nextDialogue: {fileID: 11400000, guid: 889096546518a9c4ca717021a9eceecf, type: 2}
+  - choiceText: Sorry, no.
+    nextDialogue: {fileID: 11400000, guid: a748a6299ff5b7a4683000b6632da338, type: 2}
